@@ -1,9 +1,5 @@
 package ru.demo.interference;
 
-/**
- * Класс для инкрементирования общей переменной
- */
-
 public class InterferenceThread extends Thread {
     private final InterferenceExample checker;
     private static int i;
